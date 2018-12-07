@@ -1,4 +1,7 @@
 ## Instalasi
+
+Cara menambahkan library ini ke Project Android Studio Anda.
+
 1. Tambahkan _maven repository_ di _root_ `build.gradle`
 ```gradle
 allprojects {
