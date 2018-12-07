@@ -6,7 +6,7 @@ Kamu bisa belajar lebih banyak tentang **Raja API** di [https://docs.rajaapi.com
 
 ***
 
-**Raja API - Android Kotlin** ini dikembangkan untuk mendukung Developer Android, khususnya dengan bahasa Kotlin agar lebih mudah mengakses API Wilayah Indonesia dari **Raja API**.
+**Raja API - Android Kotlin** ini dikembangkan untuk mendukung Developer Android, khususnya dengan bahasa Kotlin agar lebih mudah mengakses API Wilayah Indonesia.
 
 Wiki terdiri dari beberapa halaman, terdiri dari : 
 1. Menggunakan Wilayah API dengan Coroutine
